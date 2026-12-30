@@ -1,0 +1,50 @@
+43. SEGMENT INFORMATION
+(a) Primary Segment Information
+The Chief Operating Decision Maker (CODM) evaluates the performance of the Group as two business segments and allocates resources 
+based on value generated from these segments.
+Accordingly, the operations of the Group are reported under two Business Segments as per Ind AS 108- Operating Segment:
+a) Advanced Intermediates
+b) Phenolics
+The accounting policies of the reportable segments are same as the Group’s accounting policies. Segment profit represents the profit 
+before interest and tax earned by each segment without allocation of central administrative costs and other income. This is the measure 
+reported to the CODM.
+Transfer prices between operating segments are on arm’s length basis in a manner similar to transactions with third parties.
+ ₹ in Crores 
+ For the year ended 
+March 31, 2026
+ For the year ended 
+March 31, 2025
+I) Segment Revenue
+(a) Advanced Intermediates 2,553.32 2,527.31 
+(b) Phenolics 5,400.68 5,805.10 
+TOTAL 7,954.00 8,332.41 
+Less: Inter Segment Revenue 66.93 50.48 
+Revenue from operations 7,887.07 8,281.93 
+II) Segment Results
+Profit + Loss (-) Before Tax & Interest
+(a) Advanced Intermediates 106.95 175.70 
+(b) Phenolics 694.58 782.96 
+TOTAL 801.53 958.66 
+Less : (i) Interest Expenses 46.02 27.50 
+(ii) Other un-allocable expenditure net of un-allocable Income (14.42) (21.59) 
+(iii) Exceptional Items 12.84 -
+III) Profit Before Tax 757.09 952.75 
+IV) Segment Assets
+(a) Advanced Intermediates 3,467.62 2,512.32 
+(b) Phenolics 2,674.36 2,642.14 
+(c) Un- allocable 2,538.70 2,563.21 
+TOTAL 8,680.68 7,717.68 
+V) Segment Liabilities
+(a) Advanced Intermediates 1,252.41 583.72 
+(b) Phenolics 765.58 595.15 
+(c) Un- allocable 793.41 1,114.14 
+TOTAL 2,811.40 2,293.01 
+VI) Capital Expenditure (Excluding RTU assets)
+(a) Advanced Intermediates 1,003.66 183.16 
+(b) Phenolics 25.41 59.96 
+(c) Un- allocable 0.01 92.32 
+TOTAL 1,029.08 335.45 
+
+Notes
+forming part of the Consolidated Financial Statements as at and for the year ended March 31, 2026
+55 DEEPAK NITRITE LIMITED th Annual Integrated Report 2025-26 

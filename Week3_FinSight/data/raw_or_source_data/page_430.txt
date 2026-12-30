@@ -1,0 +1,54 @@
+₹ in Crores
+As at 
+March 31, 2026
+As at 
+March 31, 2025
+(a) Retained Earnings
+Balance at beginning of year 4,827.13 4,234.86 
+Add: Profit for the year 550.53 697.24 
+Add: Remeasurement of Defined Benefit Obligation (Net of tax) 2.73 (2.67)
+Less: Payment of Dividend on Equity Shares 102.29 102.29 
+Balance at end of year 5,278.10 4,827.13 
+Retained earnings represents the Group’s undistributed earnings after taxes.
+(b) General Reserve
+Balance at beginning of year 98.90 98.90 
+Balance at end of year 98.90 98.90 
+The general reserve is used for purposes as specified under the Companies Act, 2013. Items 
+included in the general reserve will not be reclassified subsequently to the statement of profit 
+and loss as the general reserve is created by transfer from one component of equity to another 
+and is not an item of other comprehensive income.
+(c) Capital Reserve
+Balance at beginning of year 0.71 0.71 
+Balance at end of year 0.71 0.71 
+(d) Capital Redemption Reserve
+Balance at beginning of year 0.15 0.15 
+Balance at end of year 0.15 0.15 
+Capital redemption reserve has been created pursuant to the requirements of the Act under 
+which the Group is required to transfer certain amounts on redemption of the debentures. The 
+Group has redeemed the underlying debentures in the earlier years. The capital redemption 
+reserve can be utilised for issue of bonus shares.
+(e) Securities Premium
+Balance at beginning of year 434.17 434.17 
+Balance at end of year 434.17 434.17 
+Securities premium represents the amount received in excess of the face value of the equity 
+shares. The utilisation of the securities premium is governed by the Section 52 of the Companies 
+Act, 2013.
+(f) Reserve for equity instruments through other comprehensive income
+Balance at beginning of year 0.77 0.55 
+Add: Gain / (Loss) on revaluation of Equity Instruments (Net of tax) 1.01 0.22 
+Balance at end of year 1.78 0.77 
+This reserve represents the cumulative gains and losses arising on the fair valuation of equity 
+instruments measured at fair value through other comprehensive income, net of amounts 
+reclassified to retained earnings when those assets have been disposed off.
+(g) Foreign currency translation reserve
+Balance at beginning of year (0.44) - 
+Add: Exchange Differences on translation of foreign operations (3.82) (0.44) 
+Balance at end of year (4.26) (0.44) 
+Exchange differences arising on translation of assets, liabilities, income and expenses of the 
+Group’s foreign subsidiaries are recognised in other comprehensive income and accumulated 
+separately in foreign currency translation reserve. The amounts recognised are transferred to the 
+consolidated statement of profit and loss on disposal of the related foreign subsidiaries.
+
+Notes
+forming part of the Consolidated Financial Statements as at and for the year ended March 31, 2026
+01 CORPORATE OVERVIEW 129 STATUTORY REPORTS 327 FINANCIAL STATEMENTS

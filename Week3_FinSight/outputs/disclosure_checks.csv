@@ -1,0 +1,9 @@
+financial_year,check,reported,recalculated,gap,outcome
+FY2025-26,debt_to_equity_pct,26.03,26.03,-0.0,accepted
+FY2025-26,interest_coverage_as_disclosed,25.35,25.35,0.0,accepted
+FY2025-26,ebitda_excl_other_income,973.09,980.72,-7.63,flagged
+FY2025-26,retained_earnings_rollforward,5278.1,5278.1,0.0,accepted
+FY2024-25,debt_to_equity_pct,21.58,21.58,0.0,accepted
+FY2024-25,interest_coverage_as_disclosed,46.77,46.77,-0.0,accepted
+FY2024-25,ebitda_excl_other_income,1087.51,1091.76,-4.25,flagged
+FY2024-25,retained_earnings_rollforward,4827.13,4827.14,-0.01,accepted

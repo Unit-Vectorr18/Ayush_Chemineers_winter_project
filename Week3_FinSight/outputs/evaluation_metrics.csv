@@ -1,0 +1,12 @@
+metric,numerator,denominator,value,definition,stage
+gold_fields,59.0,,59.0,fields with a verified gold value,baseline
+overall_accuracy,55.0,59,0.9322,correct / gold fields,baseline
+coverage,59.0,59,1.0,answered / gold fields,baseline
+accuracy_on_answered,55.0,59,0.9322,correct / answered fields,baseline
+silent_error_rate,0.0,59,0.0,wrong AND accepted / answered fields,baseline
+gold_fields,59.0,,59.0,fields with a verified gold value,after_retry
+overall_accuracy,59.0,59,1.0,correct / gold fields,after_retry
+coverage,59.0,59,1.0,answered / gold fields,after_retry
+accuracy_on_answered,59.0,59,1.0,correct / answered fields,after_retry
+silent_error_rate,0.0,59,0.0,wrong AND accepted / answered fields,after_retry
+cohens_kappa,,,,Not calculated: two independent human annotations are not available,all

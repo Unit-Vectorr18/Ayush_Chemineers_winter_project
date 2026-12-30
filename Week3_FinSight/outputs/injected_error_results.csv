@@ -1,0 +1,15 @@
+data_type,case,description,metric,financial_year,source_match_check,outcome,action,checks_failed,detected
+INJECTED_TEST_DATA,E1,digits transposed in total assets,total_assets,FY2025-26,on,rejected,retry_from_source,asset_split; balance_sheet; source_match,True
+INJECTED_TEST_DATA,E1,digits transposed in total assets,total_assets,FY2025-26,off,rejected,manual_review,asset_split; balance_sheet,True
+INJECTED_TEST_DATA,E2,revenue left in lakh but labelled crore,revenue_from_operations,FY2025-26,on,rejected,retry_from_source,source_match; total_income; yoy_anomaly,True
+INJECTED_TEST_DATA,E2,revenue left in lakh but labelled crore,revenue_from_operations,FY2025-26,off,flagged,manual_review,total_income; yoy_anomaly,True
+INJECTED_TEST_DATA,E3,standalone net worth labelled consolidated,net_worth_reported,FY2025-26,on,rejected,retry_from_source,net_worth; source_match,True
+INJECTED_TEST_DATA,E3,standalone net worth labelled consolidated,net_worth_reported,FY2025-26,off,flagged,manual_review,net_worth,True
+INJECTED_TEST_DATA,E4,standalone scope record,current_assets,FY2025-26,on,rejected,retry_from_source,scope,True
+INJECTED_TEST_DATA,E4,standalone scope record,current_assets,FY2025-26,off,rejected,retry_from_source,scope,True
+INJECTED_TEST_DATA,E5,ambiguous financial year,inventories,FY2025-26,on,rejected,retry_from_source,financial_year,True
+INJECTED_TEST_DATA,E5,ambiguous financial year,inventories,FY2025-26,off,rejected,retry_from_source,financial_year,True
+INJECTED_TEST_DATA,E6,wrong company,total_equity,FY2024-25,on,rejected,retry_from_source,company,True
+INJECTED_TEST_DATA,E6,wrong company,total_equity,FY2024-25,off,rejected,retry_from_source,company,True
+INJECTED_TEST_DATA,E7,unsupported unit label,cash_and_equivalents,FY2025-26,on,rejected,retry_from_source,unit,True
+INJECTED_TEST_DATA,E7,unsupported unit label,cash_and_equivalents,FY2025-26,off,rejected,retry_from_source,unit,True

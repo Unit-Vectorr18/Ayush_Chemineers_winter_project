@@ -1,0 +1,63 @@
+company,metric,value,unit,financial_year,statement_scope,report_page,statement_section,verification_status,raw_value
+Deepak Nitrite Limited,revenue_from_operations,7887.07,INR crore,FY2025-26,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,"7,887.07"
+Deepak Nitrite Limited,revenue_from_operations,8281.93,INR crore,FY2024-25,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,"8,281.93"
+Deepak Nitrite Limited,other_income,59.87,INR crore,FY2025-26,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,59.87
+Deepak Nitrite Limited,other_income,83.86,INR crore,FY2024-25,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,83.86
+Deepak Nitrite Limited,total_income,7946.94,INR crore,FY2025-26,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,"7,946.94"
+Deepak Nitrite Limited,total_income,8365.79,INR crore,FY2024-25,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,"8,365.79"
+Deepak Nitrite Limited,finance_costs,46.02,INR crore,FY2025-26,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,46.02
+Deepak Nitrite Limited,finance_costs,27.5,INR crore,FY2024-25,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,27.50
+Deepak Nitrite Limited,depreciation_amortisation,224.64,INR crore,FY2025-26,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,224.64
+Deepak Nitrite Limited,depreciation_amortisation,195.37,INR crore,FY2024-25,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,195.37
+Deepak Nitrite Limited,exceptional_items,12.84,INR crore,FY2025-26,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,12.84
+Deepak Nitrite Limited,exceptional_items,,INR crore,FY2024-25,consolidated,403,Consolidated Statement of Profit and Loss,unavailable,-
+Deepak Nitrite Limited,profit_before_tax,757.09,INR crore,FY2025-26,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,757.09
+Deepak Nitrite Limited,profit_before_tax,952.75,INR crore,FY2024-25,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,952.75
+Deepak Nitrite Limited,current_tax,190.71,INR crore,FY2025-26,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,190.71
+Deepak Nitrite Limited,current_tax,228.33,INR crore,FY2024-25,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,228.33
+Deepak Nitrite Limited,deferred_tax,15.72,INR crore,FY2025-26,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,15.72
+Deepak Nitrite Limited,deferred_tax,27.05,INR crore,FY2024-25,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,27.05
+Deepak Nitrite Limited,profit_after_tax,550.66,INR crore,FY2025-26,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,550.66
+Deepak Nitrite Limited,profit_after_tax,697.37,INR crore,FY2024-25,consolidated,403,Consolidated Statement of Profit and Loss,transcribed_from_report_text,697.37
+Deepak Nitrite Limited,inventories,862.3,INR crore,FY2025-26,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,862.30
+Deepak Nitrite Limited,inventories,926.4,INR crore,FY2024-25,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,926.40
+Deepak Nitrite Limited,trade_receivables,1505.56,INR crore,FY2025-26,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"1,505.56"
+Deepak Nitrite Limited,trade_receivables,1273.81,INR crore,FY2024-25,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"1,273.81"
+Deepak Nitrite Limited,cash_and_equivalents,243.14,INR crore,FY2025-26,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,243.14
+Deepak Nitrite Limited,cash_and_equivalents,179.41,INR crore,FY2024-25,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,179.41
+Deepak Nitrite Limited,non_current_assets,5611.3,INR crore,FY2025-26,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"5,611.30"
+Deepak Nitrite Limited,non_current_assets,4420.56,INR crore,FY2024-25,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"4,420.56"
+Deepak Nitrite Limited,current_assets,3069.38,INR crore,FY2025-26,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"3,069.38"
+Deepak Nitrite Limited,current_assets,3297.11,INR crore,FY2024-25,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"3,297.11"
+Deepak Nitrite Limited,total_assets,8680.68,INR crore,FY2025-26,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"8,680.68"
+Deepak Nitrite Limited,total_assets,7717.67,INR crore,FY2024-25,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"7,717.67"
+Deepak Nitrite Limited,equity_share_capital,27.28,INR crore,FY2025-26,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,27.28
+Deepak Nitrite Limited,equity_share_capital,27.28,INR crore,FY2024-25,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,27.28
+Deepak Nitrite Limited,other_equity,5809.55,INR crore,FY2025-26,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"5,809.55"
+Deepak Nitrite Limited,other_equity,5361.39,INR crore,FY2024-25,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"5,361.39"
+Deepak Nitrite Limited,non_controlling_interest,32.45,INR crore,FY2025-26,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,32.45
+Deepak Nitrite Limited,non_controlling_interest,35.99,INR crore,FY2024-25,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,35.99
+Deepak Nitrite Limited,total_equity,5869.28,INR crore,FY2025-26,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"5,869.28"
+Deepak Nitrite Limited,total_equity,5424.66,INR crore,FY2024-25,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"5,424.66"
+Deepak Nitrite Limited,non_current_borrowings,1134.83,INR crore,FY2025-26,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"1,134.83"
+Deepak Nitrite Limited,non_current_borrowings,1025.71,INR crore,FY2024-25,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"1,025.71"
+Deepak Nitrite Limited,current_borrowings,392.99,INR crore,FY2025-26,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,392.99
+Deepak Nitrite Limited,current_borrowings,144.82,INR crore,FY2024-25,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,144.82
+Deepak Nitrite Limited,non_current_liabilities,1532.66,INR crore,FY2025-26,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"1,532.66"
+Deepak Nitrite Limited,non_current_liabilities,1370.25,INR crore,FY2024-25,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"1,370.25"
+Deepak Nitrite Limited,current_liabilities,1278.74,INR crore,FY2025-26,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"1,278.74"
+Deepak Nitrite Limited,current_liabilities,922.76,INR crore,FY2024-25,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,922.76
+Deepak Nitrite Limited,total_liabilities,2811.4,INR crore,FY2025-26,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"2,811.40"
+Deepak Nitrite Limited,total_liabilities,2293.01,INR crore,FY2024-25,consolidated,402,Consolidated Balance Sheet,transcribed_from_report_text,"2,293.01"
+Deepak Nitrite Limited,retained_earnings,5278.1,INR crore,FY2025-26,consolidated,429,Note 19 Other Equity,transcribed_from_report_text,"5,278.10"
+Deepak Nitrite Limited,retained_earnings,4827.13,INR crore,FY2024-25,consolidated,429,Note 19 Other Equity,transcribed_from_report_text,"4,827.13"
+Deepak Nitrite Limited,cash_flow_from_operations,538.95,INR crore,FY2025-26,consolidated,404,Consolidated Cash Flow Statement,transcribed_from_report_text,538.95
+Deepak Nitrite Limited,cash_flow_from_operations,624.7,INR crore,FY2024-25,consolidated,404,Consolidated Cash Flow Statement,transcribed_from_report_text,624.70
+Deepak Nitrite Limited,total_borrowings,1527.82,INR crore,FY2025-26,consolidated,445,Note 41 Capital Management,transcribed_from_report_text,"1,527.82"
+Deepak Nitrite Limited,total_borrowings,1170.53,INR crore,FY2024-25,consolidated,445,Note 41 Capital Management,transcribed_from_report_text,"1,170.53"
+Deepak Nitrite Limited,ebitda_reported,1041.0,INR crore,FY2025-26,consolidated,164,Ten-year financial highlights,transcribed_from_report_text,1041
+Deepak Nitrite Limited,ebitda_reported,1176.0,INR crore,FY2024-25,consolidated,164,Ten-year financial highlights,transcribed_from_report_text,1176
+Deepak Nitrite Limited,net_worth_reported,5837.0,INR crore,FY2025-26,consolidated,164,Ten-year financial highlights,transcribed_from_report_text,5837
+Deepak Nitrite Limited,net_worth_reported,5389.0,INR crore,FY2024-25,consolidated,164,Ten-year financial highlights,transcribed_from_report_text,5389
+Deepak Nitrite Limited,ebit_reported,,INR crore,FY2025-26,consolidated,,Not disclosed on the face of the statements,unavailable,-
+Deepak Nitrite Limited,ebit_reported,,INR crore,FY2024-25,consolidated,,Not disclosed on the face of the statements,unavailable,-

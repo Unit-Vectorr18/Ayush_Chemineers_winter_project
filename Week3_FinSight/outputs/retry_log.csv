@@ -1,0 +1,5 @@
+metric,financial_year,first_value,retry_value,retry_outcome,first_failure
+non_current_borrowings,FY2025-26,20.0,1134.83,resolved,"value 20.0 differs from source 1134.83 | input to failed check: total_borrowings=1527.82, expected 40.00 (gap 1487.82) | changed -98% year on year"
+non_current_borrowings,FY2024-25,1134.83,1025.71,resolved,"value 1134.83 differs from source 1025.71 | input to failed check: total_borrowings=1170.53, expected 2269.66 (gap -1099.13)"
+current_borrowings,FY2025-26,20.0,392.99,resolved,"value 20.0 differs from source 392.99 | input to failed check: total_borrowings=1527.82, expected 40.00 (gap 1487.82) | changed -98% year on year"
+current_borrowings,FY2024-25,1134.83,144.82,resolved,"value 1134.83 differs from source 144.82 | input to failed check: total_borrowings=1170.53, expected 2269.66 (gap -1099.13)"
